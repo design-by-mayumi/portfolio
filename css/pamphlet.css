@@ -131,6 +131,7 @@ html.viewing { overflow:hidden }
 .pan img { display:block; flex:none; margin:auto; width:auto; height:auto; max-width:96vw; max-height:96%; object-fit:contain }
 .dismiss { position:absolute; top:calc(12px + env(safe-area-inset-top)); right:14px; width:44px; height:44px; border:none; border-radius:50%; background:#fff; color:#36777e; font:30px/1 sans-serif; cursor:pointer }
 .dismiss:focus-visible { outline-color:#ffd500 }
+#viewer.pointer-open .dismiss:focus-visible { outline:none }
 .hint { display:none }
 @media (max-width:767px) and (orientation:portrait) {
   .pan { inset:calc(64px + env(safe-area-inset-top)) 0 calc(64px + env(safe-area-inset-bottom)); overflow:hidden }

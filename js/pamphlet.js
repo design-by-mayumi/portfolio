@@ -39,7 +39,8 @@ const pan = viewer.querySelector('.pan');
 const large = pan.querySelector('img');
 let lastButton;
 document.querySelectorAll('.zoom').forEach(button => {
-  button.addEventListener('click', () => {
+  button.addEventListener('click', event => {
+    viewer.classList.toggle('pointer-open', event.pointerType === 'touch' || event.detail > 0);
     const photo = button.querySelector('img');
     lastButton = button;
     large.src = photo.currentSrc || photo.src;
@@ -51,6 +52,7 @@ document.querySelectorAll('.zoom').forEach(button => {
     viewer.showModal();
   });
 });
+viewer.addEventListener('keydown', () => viewer.classList.remove('pointer-open'));
 viewer.addEventListener('click', () => viewer.close());
 viewer.addEventListener('close', () => {
   document.documentElement.classList.remove('viewing');
