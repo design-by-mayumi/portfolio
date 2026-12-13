@@ -7,10 +7,11 @@ nav,h2,.circles h3,strong{font-family:Atma,"Comic Sans MS",sans-serif}
 header{position:fixed;inset:0 0 auto;height:var(--fv);z-index:0;color:white;background:#519197}
 header img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.5s}
 header .active{opacity:1}
+.starfish{display:contents}
 nav{display:flex;gap:2.5rem;font-size:2rem}
 header nav{position:absolute;right:9.5%;top:2.4rem}
 nav a:hover,nav a:focus-visible{color:#ffda00}
-h1{position:absolute;top:24%;width:100%;text-align:center;font:400 4rem/1.5 Knewave,"Arial Black",sans-serif;color:#ffd500}
+h1{position:absolute;top:24%;width:100%;text-align:center;font:400 4rem/1.5 Knewave,"Arial Black",sans-serif;color:#ffd500;text-shadow:0 .04em .1em rgba(26,52,57,.28)}
 main{overflow:clip;position:relative;z-index:1;padding-top:var(--fv);pointer-events:none}
 .hello{--graphic:min(69vw,100svh);width:110.4%;margin-left:-5.2%;height:var(--graphic);margin-top:calc(-1 * var(--graphic))}
 .surface{pointer-events:auto;position:relative;margin-top:-1px;padding-top:9rem;overflow:hidden;
@@ -95,8 +96,8 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
 @media(max-width:767px){
  html{font-size:clamp(14px,calc(100vw / 28),15.5px)}
  body{--fv:83svh}
- /* ヒトデの中心は元画像の左から約35%。横方向の余白内で中央へ補正 */
- header img:nth-child(3){object-position:min(0px,calc(50% + 18.675svh)) center}
+ /* 写真を全面に表示し、ヒトデの中心を左寄りに合わせる */
+ .starfish img{object-position:min(0px,calc(42vw - 43.575svh)) center}
  .hello{width:116%;margin-left:-8%;--graphic:min(72.5vw,95svh)}
  header nav{top:1.5rem;right:0;width:100%;justify-content:center;gap:1.6rem;font-size:1.25rem}
  h1{top:30%;font-size:min(1.85rem,6.6vw)}
@@ -122,18 +123,18 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
  .bio{width:20.3rem;border-radius:2rem;padding:3rem 1.45rem 3.3rem;font-size:14px;line-height:1.85}
  .bio h3{font-size:1.4rem;margin-bottom:calc(1.8rem + 16px)}
  .circles{width:min(25.5rem,96vw);height:auto}
- .circles article,.circles article:last-child,.circles article:nth-child(2){position:relative;inset:auto;width:19rem;height:19rem;margin:-1.6rem 0 0;padding-top:1.7rem}
+ .circles article,.circles article:last-child,.circles article:nth-child(2){position:relative;inset:auto;width:20rem;height:20rem;margin:-1.6rem 0 0;padding-top:calc(1.7rem + 8px)}
  .circles article:first-child{margin-top:0}
  .circles article:nth-child(2){margin-left:auto;margin-right:0}
  .circles h3,strong{font-size:1.14rem}
- .circles img{width:3.7rem;height:3.7rem;margin:.35rem auto .65rem}
- .circles p{width:13.5rem;font-size:12px;letter-spacing:.02em;line-height:1.4;margin-top:.4rem}
+ .circles img{width:3.7rem;height:3.7rem;margin:.2rem auto calc(.1rem + 4px)}
+ .circles p{width:13.5rem;font-size:12px;letter-spacing:.02em;line-height:1.4;margin-top:.28rem}
  footer{padding:5rem 0 1.5rem}
  button,.back{width:40px;height:40px;right:1.5vw}
 }
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
- *{transition:none!important}
+ *,*::before{transition:none!important}
 }
 
 /* スクロール時のアクセント。アイコンの元の回転と縮尺は維持する */
