@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>「陶と手」三つ折りパンフレット｜Mayumi Kita Portfolio</title>
+<link rel='icon' type='image/svg+xml' href='img/favicon.svg'>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atma:wght@400;500;700&amp;family=Knewave&amp;family=Noto+Sans+JP:wght@400;700;900&amp;display=swap">
+<link rel="stylesheet" href="css/pamphlet.css">
+<script defer src="js/pamphlet.js"></script>
+</head>
+<body id="top">
+<div class="pamphlet-page">
+<header>
+  <h1><a href="index.html">Mayumi Kita Portfolio</a></h1>
+  <nav aria-label="メイン">
+    <a href="index.html#work">WORK</a>
+    <a href="index.html#profile">PROFILE</a>
+    <a href="index.html#skill">SKILL</a>
+  </nav>
+</header>
+<main>
+  <article id="totote" aria-labelledby="pamphlet-title">
+    <p class="category"><span>パンフレット</span>陶器ブランド</p>
+    <h2 id="pamphlet-title">「陶と手」<wbr>三つ折りパンフレット</h2>
+    <div class="layout">
+      <div class="work">
+        <button class="zoom wide" type="button" aria-haspopup="dialog" aria-label="「陶と手」の完成イメージを拡大">
+          <img src="img/work_07.webp" width="1560" height="1170" alt="「陶と手」の三つ折りパンフレットを開いた様子と表紙">
+        </button>
+        <dl aria-label="基本情報">
+          <div><dt>制作区分</dt><dd>自主制作（公募案件を参考に制作）</dd></div>
+          <div><dt>制作目的</dt><dd>ブランドの認知拡大・商品への興味喚起・ECサイトへの誘導</dd></div>
+          <div><dt>ターゲット</dt><dd>30〜40代の女性（丁寧な暮らしに関心のある層）</dd></div>
+          <div><dt>サイズ</dt><dd>A4 三つ折り（両面フルカラー）</dd></div>
+          <div><dt>使用ツール</dt><dd>Illustrator／Photoshop</dd></div>
+          <div><dt>制作時間</dt><dd>約6〜7時間（素材準備含む）</dd></div>
+        </dl>
+      </div>
+      <section class="concept">
+        <h3>デザインの意図と工夫</h3>
+        <p>伝統的な手仕事のぬくもりと現代的な洗練さを兼ね備えた、和モダンなデザインを目指しました。</p>
+        <p>表面はスタイリッシュに仕上げ、内面は陶器の原料である土の質感を表現しました。表紙は情報を最小限に抑え、陶器そのものの魅力が引き立つ構成にしています。</p>
+        <p>写真は食器や花器など、日常の暮らしに自然と馴染むものを選定しました。</p>
+        <p>また、色味のある写真をアクセントとして取り入れ、全体にメリハリをつけています。</p>
+        <p>内面はブランドの想い、制作工程、商品紹介の順に構成し、ものづくりへの理解や共感から、商品への興味につながるよう意識しました。</p>
+        <p>また、三つ折りという媒体の特性を考慮し、折り目に文字が重ならないよう配置にも配慮しています。</p>
+      </section>
+    </div>
+    <div class="sheets">
+      <figure>
+        <figcaption>表面</figcaption>
+        <button class="zoom wide" type="button" aria-haspopup="dialog" aria-label="パンフレットの表面を拡大">
+          <img src="img/pamphlet-front.png" width="1056" height="860" loading="lazy" alt="表面の展開図。左から折り込み中面97mm、裏表紙100mm、表紙100mm">
+        </button>
+      </figure>
+      <figure>
+        <figcaption>内面</figcaption>
+        <button class="zoom wide" type="button" aria-haspopup="dialog" aria-label="パンフレットの内面を拡大">
+          <img src="img/pamphlet-inside.png" width="1056" height="860" loading="lazy" alt="内面の展開図。左からブランドの想い100mm、陶器の制作工程100mm、商品紹介97mm">
+        </button>
+      </figure>
+    </div>
+  </article>
+</main>
+<footer>© 2026 Mayumi Kita Portfolio</footer>
+</div>
+<div class="controls">
+  <button aria-label="メニュー" aria-expanded="false" aria-controls="menu"><i></i></button>
+  <nav id="menu" hidden aria-label="サイトメニュー"><a href="index.html">HOME</a><a href="index.html#work">WORK</a><a href="index.html#profile">PROFILE</a><a href="index.html#skill">SKILL</a></nav>
+  <a class="back" href="#top" aria-label="ページ上部へ">↑</a>
+</div>
+<dialog id="viewer" aria-label="パンフレットの拡大表示">
+  <div class="pan"><img alt=""></div>
+  <button class="dismiss" type="button" aria-label="拡大表示を閉じる">×</button>
+  <p class="hint">タップで閉じる</p>
+</dialog>
+</body>
+</html>
+
