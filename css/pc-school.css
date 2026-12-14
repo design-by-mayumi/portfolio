@@ -58,7 +58,7 @@ dd { overflow-wrap:anywhere; line-break:strict }
 .concept p { overflow-wrap:anywhere; line-break:strict }
 .concept p { font-size:16px; line-height:1.75; letter-spacing:.065em }
 .concept p+p { margin-top:1.2em }
-footer { text-align:center; padding:clamp(90px,10vw,160px) 0 52px }
+footer { text-align:center; padding:100px 0 52px }
 
 /* カードの背面に葉を配置 */
 .pc-school-page { position:relative; isolation:isolate; width:100%; overflow:hidden; overflow:clip }
@@ -104,7 +104,7 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
   .controls button { top:calc(12px + env(safe-area-inset-top)) }
   .back { bottom:calc(14px + env(safe-area-inset-bottom)) }
   #menu { right:max(10px,env(safe-area-inset-right)); top:calc(66px + env(safe-area-inset-top)) }
-  footer { padding:72px 0 32px; font-size:14px }
+  footer { padding:50px 0 32px; font-size:14px }
   .pc-school-page::before,.pc-school-page::after { width:30vw }
 }
 

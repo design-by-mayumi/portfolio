@@ -63,8 +63,8 @@ h2:after{content:"";position:absolute;width:11rem;height:12rem;background:url(..
 .bio{font-size:14px;line-height:1.65;background:white;width:min(63rem,87%);margin:auto;padding:5rem 6rem 5.8rem;border-radius:4.5rem}
 .bio h3{text-align:center;font-size:2rem;font-weight:400;margin-bottom:3.7rem}
 .bio h3:before,.bio h3:after{content:"";display:inline-block;background:#d9d9d9;width:2.7rem;height:2.7rem;vertical-align:bottom;clip-path:polygon(50% 0,55% 45%,100% 50%,55% 55%,50% 100%,45% 55%,0 50%,45% 45%)}
-.bio h3:before{transform:translateY(1.4rem)}
-.bio h3:after{transform:translateY(-1rem)}
+.bio h3:before{transform:translate(-3px,calc(-1rem - 9px))}
+.bio h3:after{transform:translateY(1.4rem)}
 .bio p+p{margin-top:1.375rem}
 #skill{margin-top:9rem}
 #skill h2:after{bottom:-9rem;width:9rem;transform:scaleX(-1) rotate(12deg)}
