@@ -28,7 +28,7 @@ article {
 }
 .category { display:flex; align-items:center; gap:clamp(24px,2.5vw,40px); margin-bottom:15px }
 .category span { background:#a6c9d9; color:white; font-weight:900; border-radius:99px; padding:5px 0; width:120px; text-align:center }
-h2 { font-size:clamp(23px,2vw,32px); line-height:1.45; letter-spacing:.065em; margin-bottom:clamp(26px,2.5vw,40px); text-wrap:balance }
+h2 { text-indent:-.55em; font-size:clamp(23px,2vw,32px); line-height:1.45; letter-spacing:.065em; margin-bottom:clamp(26px,2.5vw,40px); text-wrap:balance }
 
 .work { min-width:0 }
 .zoom { display:block; margin:auto; cursor:zoom-in; border:0; background:none }
@@ -168,10 +168,7 @@ h3::before,h3::after {
 .pan { overflow:auto }
 .pan img.screen { align-self:flex-start; margin:0 auto; width:min(96vw,1440px); height:auto; max-height:none }
 .pan img.mobile { width:min(96vw,510px) }
-@media (min-width:768px) {
-  .category,h2 { margin-left:2.5% }
-  article { padding-top:6% }
-}
+
 @media (max-width:767px) {
   .layout,.screens { grid-template-columns:minmax(0,1fr); gap:24px }
   .screens { margin:30px 0 0 }
