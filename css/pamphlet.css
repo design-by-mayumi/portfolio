@@ -2,17 +2,14 @@
 html { scroll-behavior:smooth; scroll-padding-top:24px }
 body {
   --paper:#ffffff;
-  --gap:clamp(52px,5.2vw,84px);
+
   font:400 16px/1.75 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
   color:#111;
   background:
-    radial-gradient(ellipse 45% 12% at 4% 16%,#e9d07060,transparent),
-    radial-gradient(ellipse 44% 12% at 98% 31%,#efafb47a,transparent),
-    radial-gradient(ellipse 55% 14% at 12% 70%,#dc9fb470,transparent),
-    radial-gradient(ellipse 38% 11% at 96% 72%,#d6ce7860,transparent),
-    radial-gradient(ellipse 50% 16% at 11% 100%,#ced47655,transparent),
-    radial-gradient(ellipse 48% 11% at 88% 97%,#d6b3bb77,transparent),
-    linear-gradient(#519197,#b8d1d3 26%,#adcbce 54%,#75a8ac 86%);
+    radial-gradient(ellipse 53% 26% at 2% 26%, #e5cc745e, transparent),
+    radial-gradient(ellipse 44% 26% at 97% 61%, #dfadbb75, transparent),
+    radial-gradient(ellipse 60% 28% at 10% 89%, #cfcd7859, transparent),
+    linear-gradient(#519197, #b8d1d3 27%, #aecbce 55%, #75a8ac 92%);
 }
 a { text-decoration:none; color:inherit }
 a:focus-visible,button:focus-visible { outline:3px solid #183f48; outline-offset:4px }
@@ -24,13 +21,13 @@ header {
 h1 { color:#ffd500; font:400 clamp(30px,3.25vw,52px)/1.2 Knewave,"Arial Black",sans-serif }
 nav { display:flex; gap:clamp(24px,2.8vw,44px); font:400 clamp(22px,2.18vw,35px)/1.4 Atma,sans-serif; color:white }
 nav a:hover,nav a:focus-visible { color:#ffda00 }
-main { display:grid; gap:var(--gap); grid-template-columns:minmax(0,1fr) }
+main { display:grid; grid-template-columns:minmax(0,1fr) }
 article {
   position:relative; background:var(--paper);
   padding:clamp(36px,3.25vw,52px) 2.8% clamp(42px,4vw,64px);
 }
 .category { display:flex; align-items:center; gap:clamp(24px,2.5vw,40px); margin-bottom:15px }
-.category span { background:#e6c66b; color:white; font-weight:900; border-radius:99px; padding:5px 0; width:120px; text-align:center }
+.category span { background:#ddb0ba; color:white; font-weight:900; border-radius:99px; padding:5px 1.3em; text-align:center }
 h2 { font-size:clamp(23px,2vw,32px); line-height:1.45; letter-spacing:.065em; margin-bottom:clamp(26px,2.5vw,40px); text-wrap:balance }
 .work { min-width:0 }
 .zoom { display:block; margin:auto; cursor:zoom-in; border:0; background:none }
@@ -97,8 +94,8 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
   h1 { font-size:clamp(23px,7.15vw,40px); text-align:center }
   nav { font-size:21px; gap:28px }
   article { padding:27px clamp(13px,4vw,28px) 30px }
-  .category { gap:20px; margin-bottom:16px }
-  .category span { width:110px; padding:4px 0 }
+  .category { gap:16px; margin-bottom:16px }
+  .category span { padding:4px 1em }
   h2 { font-size:clamp(19px,5vw,25px); letter-spacing:.035em; margin-bottom:21px }
 
   .concept p { letter-spacing:.025em }
@@ -132,16 +129,9 @@ html.viewing { overflow:hidden }
 }
 
 /* 三つ折りパンフレットのレイアウト */
-body {
-  background:
-    radial-gradient(ellipse 53% 26% at 2% 26%, #e5cc745e, transparent),
-    radial-gradient(ellipse 44% 26% at 97% 61%, #dfadbb75, transparent),
-    radial-gradient(ellipse 60% 28% at 10% 89%, #cfcd7859, transparent),
-    linear-gradient(#519197, #b8d1d3 27%, #aecbce 55%, #75a8ac 92%);
-}
-.category span { width:auto; padding-inline:1.3em; background:#ddb0ba }
+
 #pamphlet-title { margin-left:-.45em; word-break:keep-all; overflow-wrap:anywhere }
-.work { align-self:center }
+
 .sheets { width:89%; margin:clamp(44px,5vw,80px) auto 0 }
 .sheets figure {
   display:grid;
@@ -166,10 +156,8 @@ body {
   .sheets { width:100% }
 }
 @media (max-width:767px) {
-  .category { gap:16px }
-  .category span { padding-inline:1em }
-  .sheets { width:100% }
-  .sheets { margin-top:36px }
+
+  .sheets { width:100%; margin-top:36px }
   .sheets figure { display:block }
   .sheets figcaption { width:7em; font-size:16px; padding:.4em; margin:0 auto 16px }
   .sheets figure + figure { margin-top:32px }

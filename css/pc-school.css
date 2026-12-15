@@ -131,11 +131,14 @@ html.viewing { overflow:hidden }
 
 .layout {
   display:grid;
-  grid-template-columns:minmax(0,1.23fr) minmax(320px,1fr);
+  grid-template-columns:minmax(0,1.1fr) minmax(320px,1fr);
   gap:2%;
   align-items:center;
 }
-.url { margin:12px 0 0 calc(100% * 63 / 1560); overflow-wrap:anywhere }
+/* モックアップ画像の左の透明部分（原寸で63px）を補正 */
+.mockup { overflow:hidden }
+.mockup img { transform:translateX(calc(-100% * 63 / 1560)) }
+.url { margin:12px 0 0; overflow-wrap:anywhere }
 .url a { text-decoration:underline; text-underline-offset:.15em }
 #school-title { word-break:keep-all; overflow-wrap:anywhere }
 .concept {
