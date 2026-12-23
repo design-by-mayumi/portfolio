@@ -143,7 +143,7 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
  .circles article:nth-child(2){margin-left:auto}
  .circles h3,.circles strong{font-size:1.14rem}
  .circles img{width:3.7rem;height:3.7rem;margin:.2rem auto calc(.1rem + 4px)}
- .circles p{width:66%;translate:4% 0;letter-spacing:.02em;line-height:1.5;margin:.55rem auto 0;text-wrap:pretty}
+ .circles p{width:max(174px,54%);translate:3px 0;letter-spacing:.02em;line-height:1.5;margin:.55rem auto 0}
  footer{padding:5rem 0 1.5rem}
  button,.back{width:40px;height:40px;right:1.5vw}
 }
