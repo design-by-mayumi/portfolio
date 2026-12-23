@@ -31,6 +31,17 @@ h2:after{content:"";position:absolute;width:11rem;height:12rem;background:url(..
 .grid{width:min(70rem,87%);margin:3.5rem auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:min(4rem,4vw)}
 .grid article{background:#fffcfd;min-height:min(37rem,47vw)}
 .grid a{display:block}
+@keyframes work-enter {
+  from { opacity:0; translate:0 15px }
+  to { opacity:1; translate:0 0 }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .grid article.is-visible { animation:work-enter .6s ease-out backwards }
+  .grid article.is-visible:focus-within { animation-name:none }
+}
+@media (min-width:768px) and (prefers-reduced-motion:no-preference) {
+  .grid article.is-visible:nth-child(even) { animation-delay:.1s }
+}
 .preview{--zoom:1.05;height:min(27rem,34vw);display:grid;grid-template-columns:100%;place-items:center;overflow:hidden}
 .preview img{width:92.4%;height:min(23rem,29vw);object-fit:contain;transition:transform .65s ease}
 .grid article:nth-child(-n+4) .preview img{
@@ -54,7 +65,8 @@ h2:after{content:"";position:absolute;width:11rem;height:12rem;background:url(..
 .details{font-size:max(12px,1rem);padding:1rem 1.7rem 2rem}
 .details span{display:inline-block;text-align:center;min-width:7.94rem;line-height:2.375rem;margin-right:1.1rem;background:#e6c66b;border-radius:2rem;color:white;font-weight:900}
 .grid article:nth-child(-n+2) span{background:#a6c9d9}
-.grid article:last-child span{background:#deb1ba}
+.grid a[href="pamphlet.html"] span{background:#deb1ba}
+.grid a[href="nexvoid.html"] span{background:#8c80ab}
 .details h3{font-size:1.39rem;line-height:1.35;margin:1rem 0 .75rem;font-weight:900}
 #profile{margin-top:11rem}
 #profile h2:after{left:29%;bottom:-6rem;transform:rotate(-10deg);width:10rem}
@@ -70,16 +82,16 @@ h2:after{content:"";position:absolute;width:11rem;height:12rem;background:url(..
 .bio p+p{margin-top:1.375rem}
 #skill{margin-top:9rem}
 #skill h2:after{bottom:-9rem;width:9rem;transform:scaleX(-1) rotate(12deg)}
-.circles{width:76rem;position:relative;left:50%;transform:translateX(-50%);height:72rem;margin-top:2.5rem}
-.circles article{position:absolute;border-radius:50%;width:31.5rem;aspect-ratio:1;background:white;text-align:center;padding-top:3.7rem;left:14.3%}
-.circles article:nth-child(2){top:18.5rem;left:45.2%}
-.circles article:last-child{top:41rem;left:19.7%;width:31rem;padding-top:4.5rem}
-.circles h3,strong{font-size:1.75rem}
-.circles img{width:6rem;height:6rem;object-fit:contain;margin:.8rem auto 1.8rem;transform:scale(.85)}
-.circles article:first-child img{transform:rotate(45deg) scale(.85)}
-.circles article:last-child img{transform:scale(.72)}
+.circles{width:min(66rem,90%);position:relative;height:80rem;margin:2.5rem auto 0}
+.circles article{position:absolute;border-radius:50%;width:36rem;aspect-ratio:1;background:white;text-align:center;padding-top:5rem;left:0}
+.circles article:nth-child(2){top:19rem;right:0;left:auto}
+.circles article:last-child{top:43rem;left:6%;padding-top:6rem}
+.circles h3,.circles strong{font-size:1.92rem}
+.circles img{width:6rem;height:6rem;object-fit:contain;margin:.8rem auto 1.8rem;transform:scale(.94)}
+.circles article:first-child img{transform:rotate(45deg) scale(.94)}
+.circles article:last-child img{transform:scale(.8)}
 strong{font-weight:500}
-.circles p{width:19rem;margin:1.2rem auto;text-align:left;font-size:max(13px,1rem);letter-spacing:.1em;overflow-wrap:anywhere}
+.circles p{width:20.5rem;margin:1.2rem auto;text-align:left;font-size:14px;letter-spacing:.1em;overflow-wrap:anywhere}
 footer{font-size:max(12px,1rem);text-align:center;padding:11rem 0 1.5rem}
 .controls{opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;position:fixed;inset:0;pointer-events:none;z-index:2}
 .past .controls{opacity:1;visibility:visible}
@@ -109,7 +121,7 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
  h2:after,#profile h2:after,#skill h2:after{width:5rem;height:6rem;left:68%;bottom:0}
  #profile h2:after{left:7%;bottom:-2rem}
  #skill h2:after{bottom:-2rem}
- #work,#profile{width:90%;max-width:none}
+ #work,#profile,#skill{width:90%;max-width:none}
  .grid{width:100%;grid-template-columns:minmax(0,1fr);gap:2rem;margin-top:2rem}
  .grid article{min-height:0}
  .preview{height:17rem}
@@ -123,17 +135,21 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
  .portrait{width:10rem;height:10rem;margin:3rem auto -2rem}
  .portrait img{width:12rem;left:-1rem;bottom:.5rem}
  .rays{transform:scale(.6)}
- .bio{width:100%;border-radius:2rem;padding:3rem 1.35rem 3.3rem;font-size:14px;line-height:1.85}
+ .bio{width:100%;border-radius:2rem;padding:3rem 1.35rem 3.3rem;line-height:1.85}
  .bio h3{font-size:1.4rem;margin-bottom:calc(1.8rem + 16px)}
- .circles{width:min(25.5rem,96vw);height:auto}
- .circles article,.circles article:last-child,.circles article:nth-child(2){position:relative;inset:auto;width:20rem;height:20rem;margin:-1.6rem 0 0;padding-top:calc(1.7rem + 8px)}
+ .circles{width:100%;height:auto;--diameter:min(100%,clamp(320px,84vw,420px))}
+ .circles article,.circles article:last-child,.circles article:nth-child(2){position:relative;inset:auto;width:var(--diameter);height:var(--diameter);margin:min(-1.6rem,-5.5vw) 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 0 1.4rem}
  .circles article:first-child{margin-top:0}
- .circles article:nth-child(2){margin-left:auto;margin-right:0}
- .circles h3,strong{font-size:1.14rem}
+ .circles article:nth-child(2){margin-left:auto}
+ .circles h3,.circles strong{font-size:1.14rem}
  .circles img{width:3.7rem;height:3.7rem;margin:.2rem auto calc(.1rem + 4px)}
- .circles p{width:13.5rem;font-size:12px;letter-spacing:.02em;line-height:1.4;margin-top:.28rem}
+ .circles p{width:66%;letter-spacing:.02em;line-height:1.5;margin:.55rem auto 0;text-wrap:pretty}
  footer{padding:5rem 0 1.5rem}
  button,.back{width:40px;height:40px;right:1.5vw}
+}
+@media(max-width:355px){
+ .circles img{width:2.8rem;height:2.8rem;margin:.1rem auto}
+ .circles p{line-height:1.4}
 }
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}

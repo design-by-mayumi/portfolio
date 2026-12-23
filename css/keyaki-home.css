@@ -41,8 +41,6 @@ dl div {
   align-items:center;
   padding:21px 0;
   border-bottom:1px solid #999;
-  font-size:16px;
-  line-height:1.75;
 }
 dt { font-weight:700; padding-right:10px }
 dd { overflow-wrap:anywhere; line-break:strict }
@@ -55,8 +53,7 @@ dd { overflow-wrap:anywhere; line-break:strict }
 @media (max-width:360px) {
   dl div { grid-template-columns:1fr; gap:4px }
 }
-.concept p { overflow-wrap:anywhere; line-break:strict }
-.concept p { font-size:16px; line-height:1.75; letter-spacing:.065em }
+.concept p { overflow-wrap:anywhere; line-break:strict; letter-spacing:.065em }
 .concept p+p { margin-top:1.2em }
 footer { text-align:center; padding:100px 0 52px }
 
@@ -170,6 +167,7 @@ h3::before,h3::after {
 .pan img.mobile { width:min(96vw,510px) }
 
 @media (max-width:767px) {
+  .mockup img { width:calc(100% * 1560 / 1434) }
   .layout,.screens { grid-template-columns:minmax(0,1fr); gap:24px }
   .screens { margin:30px 0 0 }
   .concept { padding:28px 5% }

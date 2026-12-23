@@ -45,7 +45,6 @@ document.querySelectorAll('.zoom').forEach(button => {
     lastButton = button;
     large.src = photo.currentSrc || photo.src;
     large.alt = photo.alt;
-    large.className = button.classList.contains('square') ? 'square' : 'wide';
     large.width = photo.naturalWidth || Number(photo.getAttribute('width'));
     large.height = photo.naturalHeight || Number(photo.getAttribute('height'));
     document.documentElement.classList.add('viewing');

@@ -39,8 +39,6 @@ dl div {
   align-items:center;
   padding:21px 0;
   border-bottom:1px solid #999;
-  font-size:16px;
-  line-height:1.75;
 }
 dt { font-weight:700; padding-right:10px }
 dd { overflow-wrap:anywhere; line-break:strict }
@@ -53,8 +51,7 @@ dd { overflow-wrap:anywhere; line-break:strict }
 @media (max-width:360px) {
   dl div { grid-template-columns:1fr; gap:4px }
 }
-.concept p { overflow-wrap:anywhere; line-break:strict }
-.concept p { font-size:16px; line-height:1.75; letter-spacing:.065em }
+.concept p { overflow-wrap:anywhere; line-break:strict; letter-spacing:.065em }
 .concept p+p { margin-top:1.2em }
 footer { text-align:center; padding:100px 0 52px }
 
@@ -172,10 +169,9 @@ html.viewing { overflow:hidden }
 .concept {
   border:1px solid #999;
   border-radius:clamp(30px,3.5vw,56px);
-  margin-top:clamp(24px,2.2vw,36px);
+  margin-top:42px;
   padding:clamp(32px,3vw,48px) 7%;
 }
-.layout + .concept { margin-top:42px }
 h3 {
   display:flex;
   align-items:center;
@@ -193,8 +189,7 @@ h3::before,h3::after {
 
 @media (max-width:767px) {
   .layout { grid-template-columns:minmax(0,1fr); gap:24px }
-  .concept { padding:28px 5% }
-  .layout + .concept { margin-top:30px }
+  .concept { padding:28px 5%; margin-top:30px }
   h3 { font-size:16px; gap:.5em; text-wrap:balance }
   h3::before,h3::after { width:1.25em }
 }

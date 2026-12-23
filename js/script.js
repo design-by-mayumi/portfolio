@@ -54,6 +54,16 @@ document.querySelectorAll('.grid .preview').forEach(preview => {
 
 // 各要素が画面に入ったとき、一度だけ再生する。
 if ('IntersectionObserver' in window && !motion.matches) {
+  // 作品カードは画面に入り始めた時点で表示する。
+  const cards = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('is-visible');
+      cards.unobserve(entry.target);
+    }
+  });
+  document.querySelectorAll('.grid article').forEach(card => cards.observe(card));
+
   const accents = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (!entry.isIntersecting || entry.intersectionRatio < 0.5) continue;
