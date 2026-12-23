@@ -27,7 +27,7 @@ article {
   padding:clamp(36px,3.25vw,52px) 2.8% clamp(42px,4vw,64px);
 }
 .category { display:flex; align-items:center; gap:clamp(24px,2.5vw,40px); margin-bottom:15px }
-.category span { background:#8c80ab; color:white; font-weight:900; border-radius:99px; padding:5px 1.3em; text-align:center }
+.category span { background:#8c80ab; color:white; font-weight:900; border-radius:99px; padding:5px 0; width:120px; text-align:center }
 h2 { font-size:clamp(23px,2vw,32px); line-height:1.45; letter-spacing:.065em; margin-bottom:clamp(26px,2.5vw,40px); text-wrap:balance }
 .work { min-width:0 }
 .zoom { display:block; margin:auto; cursor:zoom-in; border:0; background:none }
@@ -91,8 +91,8 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
   h1 { font-size:clamp(23px,7.15vw,40px); text-align:center }
   nav { font-size:21px; gap:28px }
   article { padding:27px clamp(13px,4vw,28px) 30px }
-  .category { gap:16px; margin-bottom:16px }
-  .category span { padding:4px 1em }
+  .category { gap:20px; flex-wrap:wrap; margin-bottom:16px }
+  .category span { width:110px; padding:4px 0 }
   h2 { font-size:clamp(19px,5vw,25px); letter-spacing:.035em; margin-bottom:21px }
 
   .concept p { letter-spacing:.025em }
@@ -129,7 +129,7 @@ html.viewing { overflow:hidden }
 
 #nexvoid-title { margin-left:-.45em; word-break:keep-all; overflow-wrap:anywhere }
 
-.work .zoom { width:78%; max-width:440px }
+.work .zoom { width:min(100%,max(64%,400px)) }
 .gallery { width:82%; margin:clamp(40px,5vw,72px) auto 0 }
 .gallery figure {
   display:grid;
@@ -150,16 +150,14 @@ html.viewing { overflow:hidden }
   .gallery figure { grid-template-columns:minmax(260px,40%) 1fr; gap:5% }
 }
 @media (max-width:767px) {
-  .category { gap:12px; flex-wrap:wrap }
-  .category span { padding-inline:.7em }
-  .work .zoom { width:100% }
+  .work .zoom { width:min(100%,400px) }
   .gallery { width:100%; margin-top:36px }
   .gallery figure { display:block }
   .gallery figcaption { width:fit-content; margin:0 auto 16px; padding:.5em .65em }
 }
 .layout {
   display:grid;
-  grid-template-columns:minmax(0,.9fr) minmax(320px,1fr);
+  grid-template-columns:minmax(0,1.23fr) minmax(320px,1fr);
   gap:2%;
   align-items:center;
 }
