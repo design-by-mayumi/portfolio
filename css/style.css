@@ -92,7 +92,11 @@ h2:after{content:"";position:absolute;width:11rem;height:12rem;background:url(..
 .circles article:last-child img{transform:scale(.8)}
 strong{font-weight:500}
 .circles p{width:20.5rem;margin:1.2rem auto;text-align:left;font-size:14px;letter-spacing:.1em;overflow-wrap:anywhere}
-footer{font-size:max(12px,1rem);text-align:center;padding:11rem 0 1.5rem}
+footer{font-size:max(12px,1rem);text-align:center;padding:8rem 0 4rem}
+.thanks{color:white;font:400 min(2.35vw,2.2rem)/1.4 "Shadows Into Light","Segoe Print",cursive;margin-bottom:2.5em}
+.thanks span{display:block;position:relative;width:fit-content;margin:0 auto;font-size:3.7em;line-height:1.25}
+.thanks img{position:absolute;width:2.3em;right:-1.53em;top:-1.12em;pointer-events:none}
+footer::before{content:"";position:absolute;bottom:1.5rem;left:15%;width:15%;aspect-ratio:1;background:url(../img/green.png) center/contain no-repeat;opacity:.52;transform:rotate(-55deg);z-index:-1}
 .controls{opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;position:fixed;inset:0;pointer-events:none;z-index:2}
 .past .controls{opacity:1;visibility:visible}
 .controls>*{pointer-events:auto;position:absolute;right:3vw;background:#fffffff5;color:#36777e;border:0;box-shadow:0 4px 20px #274a5126}
@@ -145,6 +149,8 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
  .circles img{width:3.7rem;height:3.7rem;margin:.2rem auto calc(.1rem + 4px)}
  .circles p{width:max(174px,54%);translate:3px 0;letter-spacing:.02em;line-height:1.5;margin:.55rem auto 0}
  footer{padding:5rem 0 1.5rem}
+ .thanks{font-size:min(3.5vw,21px);margin-bottom:3em}
+ footer::before{left:3%;bottom:3.5rem;width:18%}
  button,.back{width:40px;height:40px;right:1.5vw}
 }
 @media(max-width:355px){
