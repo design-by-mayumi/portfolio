@@ -44,17 +44,22 @@ h2:after{content:"";position:absolute;width:11rem;height:12rem;background:url(..
 }
 .preview{--zoom:1.05;height:min(27rem,34vw);display:grid;grid-template-columns:100%;place-items:center;overflow:hidden}
 .preview img{width:92.4%;height:min(23rem,29vw);object-fit:contain;transition:transform .65s ease}
-.grid article:nth-child(-n+4) .preview img{
+.grid :is(article:nth-child(-n+4),a[href="offtrack.html"]) .preview img{
   width:94%;
   position:relative;
   bottom:1rem;
+}
+/* 16:9の動画と横長バナーの画像下端を合わせる */
+.grid a[href="offtrack.html"] .preview{container-type:inline-size}
+.grid a[href="offtrack.html"] .preview img{
+  translate:0 calc((min(100%,94cqw * 628 / 1200) - min(100%,94cqw * 9 / 16)) / 2);
 }
 /* Webサイト2点は左右の透明部分を除いた1434pxをバナーと同じ幅に揃える */
 .grid article:nth-child(-n+2) .preview img{
   width:calc(94% * 1560 / 1434);
   justify-self:center;
 }
-.grid article:nth-child(-n+4) .details{position:relative;bottom:2rem}
+.grid :is(article:nth-child(-n+4),a[href="offtrack.html"]) .details{position:relative;bottom:2rem}
 
 @media(prefers-reduced-motion:no-preference){
   .grid a:focus-visible img{transform:scale(var(--zoom))}
@@ -66,6 +71,7 @@ h2:after{content:"";position:absolute;width:11rem;height:12rem;background:url(..
 .details span{display:inline-block;text-align:center;min-width:7.94rem;line-height:2.375rem;margin-right:1.1rem;background:#e6c66b;border-radius:2rem;color:white;font-weight:900}
 .grid article:nth-child(-n+2) span{background:#a6c9d9}
 .grid a[href="pamphlet.html"] span{background:#deb1ba}
+.grid a[href='offtrack.html'] span{background:#d19b75}
 .grid a[href="nexvoid.html"] span{background:#8c80ab}
 .details h3{font-size:1.39rem;line-height:1.35;margin:1rem 0 .75rem;font-weight:900}
 #profile{margin-top:11rem}
@@ -130,8 +136,8 @@ button[aria-expanded=true] i:after{transform:translateY(-1px) rotate(-45deg)}
  .grid article{min-height:0}
  .preview{height:17rem}
  .preview img{width:93.6%;height:15rem}
-  .grid article:nth-child(-n+4) .preview img{bottom:.55rem}
-  .grid article:nth-child(-n+4) .details{bottom:1.3rem}
+  .grid :is(article:nth-child(-n+4),a[href="offtrack.html"]) .preview img{bottom:.55rem}
+  .grid :is(article:nth-child(-n+4),a[href="offtrack.html"]) .details{bottom:1.3rem}
  .details{padding:.7rem 1rem 1.4rem;font-size:12px}
  .details h3{font-size:.91rem;margin:.8rem 0 .6rem}
  .details span{line-height:1.8rem;min-width:6rem}
