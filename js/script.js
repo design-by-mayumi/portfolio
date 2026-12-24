@@ -71,5 +71,5 @@ if ('IntersectionObserver' in window && !motion.matches) {
       accents.unobserve(entry.target);
     }
   }, { threshold: 0.5, rootMargin: '0px 0px -24px 0px' });
-  document.querySelectorAll('.rays, .circles img').forEach(item => accents.observe(item));
+  document.querySelectorAll('.rays, .circles img, .thanks').forEach(item => accents.observe(item));
 }
